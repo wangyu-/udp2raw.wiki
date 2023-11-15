@@ -27,3 +27,8 @@ iptables -I INPUT -s 44.55.66.77/32 -p tcp -m tcp --sport 9966 -j DROP
 zoom-in if not large enough
 
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw/unified/images/android.png)
+
+
+# Other Workarounds
+
+If you android devie is not rooted, there are other workarounds exists:
