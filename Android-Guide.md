@@ -29,7 +29,7 @@ zoom-in if not large enough
 ![](https://raw.githubusercontent.com/wangyu-/udp2raw/unified/images/android.png)
 
 
-# Other Workarounds
+# Workarounds
 
 If you android devie is not rooted, there are other workarounds exists:
 
