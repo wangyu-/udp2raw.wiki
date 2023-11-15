@@ -32,3 +32,5 @@ zoom-in if not large enough
 # Other Workarounds
 
 If you android devie is not rooted, there are other workarounds exists:
+
+https://github.com/wangyu-/udp2raw/discussions/497#discussioncomment-7516832
