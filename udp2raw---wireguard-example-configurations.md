@@ -1,6 +1,6 @@
-[udp2raw+ wireguard example 1](https://github.com/wangyu-/udp2raw/discussions/494)
+[udp2raw+ wireguard example 1](https://gist.github.com/hamid-rostami/5ed34fe1948f40685f7035de36be7035)
 
-[udp2raw+ wireguard example 2](https://github.com/wangyu-/udp2raw/issues/466)
+[udp2raw+ wireguard example 2](https://www.procustodibus.com/blog/2022/02/wireguard-over-tcp/)
 
 ### Additional Note
 
