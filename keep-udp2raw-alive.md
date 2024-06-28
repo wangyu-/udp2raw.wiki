@@ -1,4 +1,4 @@
-a simple method to keep udp2raw alive, in the case udp2raw quit
+a simple method to keep udp2raw alive, in the case udp2raw quits
 
 (This is actually basic linux usage, which is out of scope of udp2raw. I am keeping it here as a friendly reminder)
 
