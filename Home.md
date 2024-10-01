@@ -35,7 +35,7 @@ Welcome to the udp2raw-tunnel wiki!
 
 [[keep udp2raw alive]]
 
-[[Dirty experience in dealing with ISP load balancing]]
+[[Dirty experience in dealing with ISP load balancing]] (newly added)
 ## 中文
 
 [[中文文章]]
